@@ -1,0 +1,220 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:Segoe UI, sans-serif;
+  scroll-behavior:smooth;
+  color:white;
+}
+
+/* Logo Styling */
+.logo-container {
+  position: fixed;
+  top: 10px;
+  left: 10px;
+  z-index: 1000;
+}
+
+.logo-container img {
+  width: 120px;
+  height: auto;
+  border-radius: 5px;
+}
+
+/* NAVBAR */
+nav{
+  position:fixed;
+  top:0;
+  width:100%;
+  background:#000;
+  padding:18px;
+  text-align:center;
+  z-index:900;
+}
+
+/* NAV BUTTONS GLASS STYLE */
+nav a{
+  color:white;
+  text-decoration:none;
+  margin:0 12px;
+  padding:10px 22px;
+  border-radius:12px;
+  background:rgba(255,255,255,0.08);
+  backdrop-filter:blur(6px);
+  border:1px solid rgba(255,255,255,0.2);
+  box-shadow:0 0 10px rgba(0,0,0,0.4);
+  transition:all .35s ease;
+  position:relative;
+  overflow:hidden;
+}
+
+/* SHINE ANIMATION */
+nav a::before{
+  content:"";
+  position:absolute;
+  top:0;
+  left:-75%;
+  width:50%;
+  height:100%;
+  background:linear-gradient(120deg,transparent,rgba(255,255,255,0.6),transparent);
+  transform:skewX(-25deg);
+  transition:.6s;
+}
+
+nav a:hover::before{
+  left:130%;
+}
+
+/* HOVER EFFECT */
+nav a:hover{
+  color:#00eaff;
+  box-shadow:
+    0 0 10px #00eaff,
+    0 0 25px #00eaff;
+  transform:translateY(-2px) scale(1.05);
+}
+
+/* SECTIONS */
+section{
+  height:100vh;
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  align-items:center;
+  text-align:center;
+  padding:20px;
+  background-size:cover;
+  background-position:center;
+  background-repeat:no-repeat;
+  background-attachment:fixed;
+}
+
+/* GLASS TEXT BOX */
+section p{
+  max-width:700px;
+  line-height:1.7;
+  font-size:18px;
+  background:rgba(255,255,255,0.15);
+  padding:18px 25px;
+  border-radius:15px;
+  backdrop-filter:blur(10px);
+  border:1px solid rgba(255,255,255,0.25);
+  box-shadow:0 8px 25px rgba(0,0,0,0.4);
+}
+
+/* HEADINGS GLASS BOX */
+section h1{
+  font-size:60px;
+  margin-bottom:20px;
+  padding:15px 35px;
+  border-radius:16px;
+  background:rgba(0,0,0,0.45);
+  backdrop-filter:blur(8px);
+  border:1px solid rgba(255,255,255,0.2);
+  box-shadow:0 8px 25px rgba(0,0,0,0.6);
+  transition:.4s;
+}
+
+/* BACKGROUND IMAGES */
+#home{background-color:#000428;}
+#about{background-image:url("2.png");}
+#services{background-image:url("1.png");}
+#portfolio{background-image:url("4.jpg");}
+#team{background-image:url("5.jpg");}
+#blog{background-image:url("6.jpg");}
+#contact{
+  background:linear-gradient(135deg,#000428,#004e92);
+}
+
+/* UNIQUE FONTS */
+
+/* HOME */
+#home h1{
+  font-family:'Rubik Glitch', cursive;
+  font-size:90px;
+  color:#fff;
+  text-shadow:0 0 5px #889115,0 0 10px #889115,0 0 20px #f6d365,0 0 40px #f6d365;
+  animation:flicker 2s infinite alternate;
+}
+
+/* ABOUT */
+#about h1{
+  font-family:'Playfair Display', serif;
+  font-size:90px;
+  background:linear-gradient(45deg,#f6d365,#fda085);
+  -webkit-background-clip:text;
+  color:transparent;
+}
+
+/* SERVICES */
+#services h1{
+  font-family:'Orbitron', sans-serif;
+  font-size:90px;
+  color:transparent;
+  -webkit-text-stroke:2px #fff;
+  letter-spacing:4px;
+}
+
+/* PORTFOLIO */
+#portfolio h1{
+  font-family:'Bebas Neue', sans-serif;
+  font-size:90px;
+}
+
+#portfolio h1:hover{
+  letter-spacing:12px;
+  color:#fff;
+  text-shadow:0 0 20px rgba(255,255,255,0.9);
+}
+
+/* TEAM */
+#team h1{
+  font-family:'Cinzel', serif;
+  font-size:90px;
+  color:#fff;
+  text-shadow:
+    3px 3px 0 #000,
+    6px 6px 0 rgba(0,0,0,0.5),
+    10px 10px 20px rgba(0,0,0,0.8);
+}
+
+/* BLOG */
+#blog h1{
+  font-family:'Pacifico', cursive;
+  font-size:90px;
+  color:#39ff14;
+  animation:glow 1.5s infinite alternate;
+}
+
+/* CONTACT */
+#contact h1{
+  font-family:'Rajdhani', sans-serif;
+  font-size:90px;
+  position:relative;
+}
+
+#contact h1::after{
+  content:"";
+  position:absolute;
+  left:0;
+  bottom:-10px;
+  width:0%;
+  height:4px;
+  background:#00eaff;
+  transition:.4s;
+}
+
+#contact h1:hover::after{
+  width:100%;
+}
+
+/* ANIMATIONS */
+@keyframes flicker{
+  0%{opacity:1;}
+  100%{opacity:.85;}
+}
+
+@keyframes glow{
+  from{text-shadow:0 0 10px #39ff14;}
+  to{text-shadow:0 0 30px #39ff14,0 0 50px #39ff14;}
+}
